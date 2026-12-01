@@ -1,6 +1,6 @@
 ### Hi there! <img src="https://media0.giphy.com/media/zkMri4yiJ3Mdy/giphy.gif?cid=ecf05e47r1ceeozu29ruocwwv60l06z9ymx2bcasc3dktwxr&rid=giphy.gif&ct=g" width="25"> I'm
 
-<img align="right" alt="© 2021 Taylor Swift + Eevee image copyright, kura [atpersand] kura [dot] gg" title="© 2021 Taylor Swift + Eevee image copyright, kura [atpersand] kura [dot] gg" src="https://avatars.githubusercontent.com/u/5956688?s=400&u=1055fcfc1291442f81417570c11fd078fa983d65&v=4" />
+<a href="https://prtx.github.io/the-listening-constraint/"><img align="right" width="380" alt="The Listening Constraint, ten songs for life" src="assets/vinyl.svg" /></a>
 
 - 40% developer
   - I mostly work with Python.
